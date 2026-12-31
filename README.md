@@ -1,6 +1,6 @@
 # Military Calisthenics 28
 
-Companion web app for the book *Military Calisthenics for Men Over 50*.
+Companion web app for the book *Start From Zero: Military Calisthenics for Men Over 50*.
 
 - One static page (`index.html`): no server, no accounts, no API keys. Fonts and illustrations are inside the file.
 - Works offline after the first visit (`sw.js`) and can be added to the home screen (`manifest.webmanifest`).
